@@ -1,6 +1,6 @@
 | **Name:** |Sujithra.B | **Reg. No.:** |26016937 |
 |---|---|---|---|
-| **Date:** |10/10/2026 | **Batch / Section:** |26ODJ082 |
+| **Date:** |24/10/2026 | **Batch / Section:** |26ODJ082 |
 
 ---
 
